@@ -1,0 +1,128 @@
+/* ------------------------------
+   Global Button Styles
+------------------------------ */
+button {
+  text-align: center;
+  border: none;
+  height: 40px;
+  width: 150px;
+  color: #f7f7f7;
+  cursor: pointer;
+}
+
+/* ------------------------------
+   Layout Containers
+------------------------------ */
+.button-section {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* E-Commerce Section */
+.ecommerce-buttons {
+  display: flex;
+}
+
+.cart-container,
+.demo-container {
+  display: flex;
+  background-color: bisque;
+  height: 80px;
+  width: 175px;
+  align-items: center;
+  margin: 40px;
+  padding-left: 25px;
+}
+
+/* Service Section */
+.service-buttons {
+  display: flex;
+}
+
+.consultation-container,
+.get-started-container {
+  display: flex;
+  background-color: antiquewhite;
+  height: 80px;
+  align-items: center;
+  margin: 40px;
+  padding-left: 25px;
+}
+
+.consultation-container {
+  width: 270px;
+}
+
+.get-started-container {
+  width: 175px;
+}
+
+/* Product Section */
+.product-buttons {
+  background-color: peru;
+  margin: 40px;
+  width: 45%;
+  padding: 20px;
+}
+
+/* Trial Section */
+.trial-buttons {
+  background-color: #f7f7f7;
+  margin: 40px;
+  width: 45%;
+  padding: 20px;
+}
+
+/* ------------------------------
+   Button Variants
+------------------------------ */
+.add-to-cart {
+  background-color: aqua;
+}
+
+.request-demo {
+  background-color: darkblue;
+  border-radius: 4px;
+}
+
+.get-consultation {
+  background-color: #000;
+  width: 250px;
+}
+
+.get-started {
+  background-color: darkslateblue;
+  color: #f7f7f7;
+  border-radius: 20px 0 20px 0;
+}
+
+.shop-mattresses {
+  color: #f7f7f7;
+  width: 47%;
+  background-color: darkturquoise;
+  border: 2px solid white;
+  margin-right: 10px;
+}
+
+.watch-video {
+  color: #f7f7f7;
+  background-color: transparent;
+  border: 2px solid white;
+}
+
+.start-trial {
+  color: #f7f7f7;
+  width: 47%;
+  background-color: darkturquoise;
+  border: 2px solid white;
+  margin-right: 10px;
+  border-radius: 8px;
+}
+
+.talk-to-us {
+  color: blue;
+  background-color: transparent;
+  border: 2px solid white;
+  border-radius: 8px;
+  box-shadow: 0px 2px 4px;
+}
